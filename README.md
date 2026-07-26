@@ -24,3 +24,12 @@ This repository contains the cloud-computing workflow and functional codebase us
 3. Paste the code into the center editor canvas.
 4. On **Line 11**, replace the Asset path ID string with your target municipal or ward feature collection asset.
 5. Click **Run**, navigate to the **Tasks** panel on the top right, and click the blue **Run** button to launch the download process.
+## Final Cartographic Map Layouts
+
+### Chapainawabganj Municipality NDVI Map
+![Chapainawabganj NDVI Map](chapainawabganj_ndvi.png)
+
+### Shibganj Municipality NDVI Map
+![Shibganj NDVI Map](shibganj_ndvi.png)
+
+***
